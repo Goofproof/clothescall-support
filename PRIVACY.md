@@ -13,7 +13,7 @@ weather service when you pick a city on Today.
 Photos in your photo library, and archive files you choose to import, are read on the
 device to find the clothes you wear. They are never changed or uploaded. The app stores:
 
-- Your catalog of garments, when you wore them, and the corrections you make.
+- Your catalog of garments, when you wore them, which suggested fits you wore or passed on, and the corrections you make.
 - Only if you turn on face matching: a numeric description of your face, used to find
   you in group photos. No face description of anyone else is ever stored.
 - A numeric description of each of your garments, used to match fits.
