@@ -76,4 +76,4 @@ limit and collects nothing.
 
 ## Contact
 
-Open an issue at https://github.com/Goofproof/clothescall-support/issues. Do not put personal details in a public issue; say you need a private reply and we will follow up.
+Email support@clothescall.app, or open an issue at https://github.com/Goofproof/clothescall-support/issues (issues are public; use email for anything personal).
