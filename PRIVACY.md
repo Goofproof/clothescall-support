@@ -10,7 +10,7 @@ support@clothescall.app.
   and improve Clothes Call, including teaching our models what looks good.
 - We count how the app is used so we can make it better. No ads, no advertising ID, and we do not sell
   your personal information.
-- Premium is paid through Apple or Google. We never see your card.
+- Clothes Call is free. Some shop links may earn us a commission from the store; you pay the same.
 - You can export your data, delete it, and turn off usage counts in Settings.
 
 ## What stays on your phone
@@ -34,8 +34,10 @@ built, a fit worn, a pick made), how long things take, crashes and errors, with 
 version, app version and a random install id. They never include your photos, your closet's contents or
 your face data. You can turn them off in Settings.
 
-**Premium.** Apple or Google handles payment and tells us whether your subscription is active. We never
-receive your card or billing address.
+**Shop links.** When you tap a link to a store, the store, and the affiliate network that tracks the
+link, learns the visit came from Clothes Call so we can be paid a commission if you buy. They may tell us
+that a purchase happened and its amount, never who you are or how you paid. What you do on their site
+follows their privacy policy.
 
 **Support.** If you email us, we keep the conversation.
 
@@ -58,7 +60,7 @@ not us.
 
 We do not sell your personal information and do not share it for targeted advertising. Service providers
 that run parts of Clothes Call for us, under contract and only for that purpose: Cloudflare (servers,
-storage, email forwarding), Apple and Google (sign-in, payments, app delivery), and the providers of our
+storage, email forwarding), Apple and Google (sign-in, app delivery), affiliate networks (shop links), and the providers of our
 usage counts and crash reports. We may disclose information if the law requires it, to protect people or
 the service, or to a buyer or successor if Molten Crow LLC or Clothes Call is sold or merged, under this
 policy's promises.

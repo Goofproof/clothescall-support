@@ -31,11 +31,10 @@ Swimwear and shirtless photos are fine. Posts are screened automatically and som
 to review. We may hide, remove or refuse any post and suspend or close any account that breaks these
 rules, without notice. Use Report and Block on any post.
 
-## Premium
+## Free, and shop links
 
-Premium features are sold as a subscription through Apple's App Store or Google Play and follow their
-terms for payment, renewal, cancellation and refunds. Prices can change; a change applies at your next
-renewal after notice. What is included can change over time.
+Clothes Call is free. Shop links open stores we do not run; some links may earn us a commission when you
+buy, at no extra cost to you. What you buy, and any problem with it, is between you and the store.
 
 ## Our content
 
