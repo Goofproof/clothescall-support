@@ -1,83 +1,93 @@
 # Clothes Call Privacy Policy
 
-Effective October 2026. This is the hosted copy of the policy shown in the app
-(Settings, Privacy policy). Keep the two in sync.
+Effective December 10, 2026. Clothes Call is made by Molten Crow LLC, a Texas company ("we"). Questions:
+support@clothescall.app.
 
-Your closet stays on your phone. Three things can leave it, each only on your say so. A
-fit goes to the Mog feed when you tap Post. A trip's map location goes to the weather
-service when you ask Pack for a forecast. Your home city's map location goes to the
-weather service when you pick a city on Today.
+## The short version
 
-## The closet, on this phone only
+- Your closet is built on your phone from your photos. Your camera roll is never uploaded.
+- What you put on Mog (fits you post, your picks, your profile) is on our servers, and we use it to run
+  and improve Clothes Call, including teaching our models what looks good.
+- We count how the app is used so we can make it better. No ads, no advertising ID, and we do not sell
+  your personal information.
+- Premium is paid through Apple or Google. We never see your card.
+- You can export your data, delete it, and turn off usage counts in Settings.
 
-Photos in your photo library, and archive files you choose to import, are read on the
-device to find the clothes you wear. They are never changed or uploaded. The app stores:
+## What stays on your phone
 
-- Your catalog of garments, when you wore them, which suggested fits you wore or passed on, and the corrections you make.
-- Only if you turn on face matching: a numeric description of your face, used to find
-  you in group photos. No face description of anyone else is ever stored.
-- A numeric description of each of your garments, used to match fits.
+Photos in your library, and archive files you choose to import, are read on the device to find the
+clothes you wear. They are never uploaded. On the phone the app keeps your catalog of garments, when you
+wore them, which suggested fits you wore or passed on, your corrections, a numeric description of each
+garment, and, only if you turn on face matching, a numeric description of your own face (never anyone
+else's). Turning off face matching deletes it.
 
-## The Mog feed
+## What we collect
 
-Judging without signing in makes a guest account on our server: a random id, a handle we pick,
-your age range, and your picks. Guests cannot post. Signing in with Apple or Google gives us a
-user id and a handle. Nothing else from your account is requested.
+**Mog.** Judging creates a guest account: a random id, a handle we pick, your age range, and your picks.
+Signing in with Apple or Google adds that account's user id. A fit you post sends the photo you chose,
+the boxes around its pieces, a numeric description of each piece, the room you pick and, if you add one,
+your city. We keep your posts, picks, passes, skips, reports, blocks, the photographers you see less of,
+and the shop links you tap, with times.
 
-A fit you post sends to our server: the photo you chose, the boxes around its pieces,
-and a numeric description of each piece. Other signed-in users can see and vote on it.
-We store your posts, votes, passes and skips, reports, blocks and the shop links you tap,
-with timestamps. A post also carries the room you pick for it (Urban, Comfort and so on)
-and, only if you add one, your city. Our server runs on Cloudflare.
+**Usage counts.** The app sends us events about how it is used: screens opened, steps finished (closet
+built, a fit worn, a pick made), how long things take, crashes and errors, with your device model, OS
+version, app version and a random install id. They never include your photos, your closet's contents or
+your face data. You can turn them off in Settings.
 
-You can delete any post from the Me screen. A deleted post leaves the feed and the Top
-list. Blocked users' posts are hidden from you. Reports hide a post after enough of them.
+**Premium.** Apple or Google handles payment and tells us whether your subscription is active. We never
+receive your card or billing address.
 
-## Group photos you post
+**Support.** If you email us, we keep the conversation.
 
-Only your own pieces are tagged on a post. Other people in the photo are visible in it.
-Post group photos with their okay.
+**Forecasts.** When you pick a city in Pack or on Today, the phone sends only its map coordinates, rounded
+to about a kilometer, to the US National Weather Service (api.weather.gov). That request goes to them,
+not us.
 
-## Forecasts in Pack and on Today
+## How we use it
 
-When you pick a destination in Pack, or a home city on Today, the app looks the city up
-on the phone and sends
-only its map coordinates, rounded to about a kilometer, to the US National Weather
-Service (api.weather.gov) to get the forecast. The city name, your closet and your
-trip dates are not sent. The Weather Service's own privacy policy covers that request.
-Stop using a city on Today and the app stops asking for its forecast.
+- To run Clothes Call: show fits, run duels, rank the feed, score outfits, keep your account working.
+- To improve it: find where people get stuck, fix crashes, and train and test our models (taste, the
+  outfit score, the upload safety screen) on Mog posts, picks and usage counts.
+- To keep it safe: screen uploads, review reported or held posts, block abuse, and meet legal duties.
+- To talk to you: replies to support, and notices about your account or changes to this policy. Product
+  news only if you opt in.
+- Aggregated and de-identified data (for example, "white sneakers won 61% of duels in Austin this
+  month") may be used or shared to describe trends. It cannot identify you.
 
-## Sharing a fit
+## Who else handles it
 
-Share on a fit makes one picture of it on the phone and hands it to your phone's share
-sheet. The app sends it nowhere itself; where it goes is your choice in the share sheet.
+We do not sell your personal information and do not share it for targeted advertising. Service providers
+that run parts of Clothes Call for us, under contract and only for that purpose: Cloudflare (servers,
+storage, email forwarding), Apple and Google (sign-in, payments, app delivery), and the providers of our
+usage counts and crash reports. We may disclose information if the law requires it, to protect people or
+the service, or to a buyer or successor if Molten Crow LLC or Clothes Call is sold or merged, under this
+policy's promises.
 
-## No tracking
+## What other people can see
 
-There is no analytics, no advertising identifier and no crash reporting service. The
-closet makes no network requests; the feed talks only to our server, and the forecasts
-in Pack and on Today only to the National Weather Service.
+Fits you post, your handle, and your public Mog results can be seen by other users. Your picks are
+anonymous: posters see totals, never who picked. Other people in a group photo you post are visible in it,
+so post group photos with their okay.
 
-## Shopping links
+## How long we keep it
 
-Links open your web browser. A link from a mogger's fit carries a tag that credits that
-mogger. What happens on the shop's site is governed by them, not by Clothes Call.
+Posts and picks stay until you delete them or your account. Usage counts are kept up to 24 months, then
+deleted or kept only in aggregate. Held or removed posts are kept up to 90 days for safety review. Backups
+roll off within 30 days after deletion.
 
-## Your control
+## Your choices
 
-Settings has Export my data and Delete everything. Turning off face matching deletes
-the face description. Me has Delete my account, which removes your posts, their photos,
-your votes and your handle from our server. Deleting the app deletes everything it stored
-on the phone; posts stay on the feed until you delete them or the account.
+Settings: export your data, delete everything on the phone, turn off usage counts, turn off face matching.
+Me: delete any post, or delete your account, which removes your posts, their photos, your picks and your
+handle from our servers. Depending on where you live, you may have rights to access, correct, delete or
+port your data, or to object to some uses; email support@clothescall.app and we will answer within 45 days.
 
 ## Age
 
-Mog asks for an age range (under 13, 13 to 17, or 18 and over), never a birthday. Where your
-phone's app store already knows your age range and the law calls for it, the app asks the store
-instead of you. For now Mog is for 18 and over; under 13 never gets a Mog account. The range stays
-with the app and with your guest account on our server. The closet has no age limit and collects
-nothing.
+Mog asks for an age range, never a birthday, or reads it from your phone's app store where the law calls
+for it. Mog is for 18 and over for now. Under 13 never gets a Mog account, and we do not knowingly collect
+personal information from anyone under 13. The closet works for everyone and stays on the phone.
 
-## Contact
+## Changes
 
-Email support@clothescall.app, or open an issue at https://github.com/Goofproof/clothescall-support/issues (issues are public; use email for anything personal).
+If we change this policy in a way that matters, we will tell you in the app before it takes effect.
