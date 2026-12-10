@@ -18,10 +18,11 @@ device to find the clothes you wear. They are never changed or uploaded. The app
   you in group photos. No face description of anyone else is ever stored.
 - A numeric description of each of your garments, used to match fits.
 
-## The Mog feed, if you sign in
+## The Mog feed
 
-Signing in with Apple or Google gives us a user id and a handle. Nothing else from your
-account is requested.
+Judging without signing in makes a guest account on our server: a random id, a handle we pick,
+your age range, and your picks. Guests cannot post. Signing in with Apple or Google gives us a
+user id and a handle. Nothing else from your account is requested.
 
 A fit you post sends to our server: the photo you chose, the boxes around its pieces,
 and a numeric description of each piece. Other signed-in users can see and vote on it.
@@ -71,8 +72,11 @@ on the phone; posts stay on the feed until you delete them or the account.
 
 ## Age
 
-The feed is for people 18 and over; sign-in asks you to confirm. The closet has no age
-limit and collects nothing.
+Mog asks for an age range (under 13, 13 to 17, or 18 and over), never a birthday. Where your
+phone's app store already knows your age range and the law calls for it, the app asks the store
+instead of you. For now Mog is for 18 and over; under 13 never gets a Mog account. The range stays
+with the app and with your guest account on our server. The closet has no age limit and collects
+nothing.
 
 ## Contact
 
